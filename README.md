@@ -99,11 +99,10 @@ AI project/
 ├── Tashkent_Air_Quality_Presentation.pptx    5-minute presentation (7 slides, speaker notes included)
 ├── Tashkent_Air_Quality_Report.docx          Written report (4 pages, 12 pt)
 ├── Speaker_Script.docx                       Printable talk script (~4.5 minutes)
-├── code/
-│   ├── analysis.py                           Full analysis: checks, EDA, models, figures
-│   ├── tashkent_daily.csv                    Daily dataset (700 rows)
-│   └── diurnal.csv                           Hourly winter/summer profile
-└── figures/                                  The six charts used in the slides and report (PNG)
+└── code/
+    ├── analysis.py                           Full analysis: checks, EDA, models, figures
+    ├── tashkent_daily.csv                    Daily dataset (700 rows)
+    └── diurnal.csv                           Hourly winter/summer profile
 ```
 
 ---
