@@ -96,8 +96,8 @@ PM2.5 (particles smaller than 2.5 µm) is the air pollutant with the largest hea
 ```
 AI project/
 ├── README.md                                 This file
-├── Tashkent_Air_Quality_Presentation.pptx    5-minute presentation (7 slides, speaker notes included)
-├── Tashkent_Air_Quality_Report.docx          Written report (4 pages, 12 pt)
+├── TEAM_2nd_PJT.pptx                         5-minute presentation (7 slides, speaker notes included)
+├── TEAM_2nd_PJT_Doc.docx                     Written report (4 pages, 12 pt)
 ├── Speaker_Script.docx                       Printable talk script (~4.5 minutes)
 └── code/
     ├── analysis.py                           Full analysis: checks, EDA, models, figures
